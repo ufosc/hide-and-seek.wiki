@@ -12,6 +12,7 @@ Unlike many open source projects, we track work through feature branches rather 
   - Existing feature branches (click the branch dropdown in GitHub and select "View all branches")
 - If you find an issue you want to work on, leave a comment so the tech leads can mark it as `in progress`
 - You can take over any branch that hasn't had activity for **five days** or more, or is marked with the `stale` label
+- If you don't have access to create a feature branch on the repo, reach out to one of the tech leads in the [OSC Discord](https://discord.gg/v7MuadETJ3)
 
 ## 3. Create a New Branch
 
