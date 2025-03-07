@@ -13,3 +13,9 @@ If you've run into a problem you believe others may run into, please include it 
 ### Stuck Pulling Schema
 
 * Replace the 6543 in your schema's .env, with 5432, as according to [this](https://github.com/drizzle-team/drizzle-orm/issues/2590#issuecomment-2474146785) random github discussion post
+
+## Frontend Problems:
+
+### JSON Parse Error
+
+* If you are receiving a JSON parse error when trying to create a game, it means that the frontend was not able to connect to supabase. To fix this, run `ngrok http 54321` and copy the forwarding URL it prints out into `EXPO_PUBLIC_SUPABASE_API_URL` in `mobile/.env`
