@@ -19,3 +19,7 @@ If you've run into a problem you believe others may run into, please include it 
 ### JSON Parse Error
 
 * If you are receiving a JSON parse error when trying to create a game, it means that the frontend was not able to connect to supabase. To fix this, run `ngrok http 54321` and copy the forwarding URL it prints out into `EXPO_PUBLIC_SUPABASE_API_URL` in `mobile/.env`
+
+### Unknown at rule @tailwind in global.css
+
+* Make sure you install the VSCode Tailwind CSS IntelliSense extension and at the bottom right, click the button that says `css` and change it to `tailwind css`
