@@ -16,7 +16,6 @@ The Hide and Seek project uses several modern technologies to create a robust ap
 - **[tRPC](https://trpc.io/)** - End-to-end typesafe APIs made simple
 - **[Drizzle ORM](https://orm.drizzle.team/)** - TypeScript ORM for SQL databases with a focus on type safety
 - **[Zod](https://zod.dev/)** - TypeScript-first schema validation with static type inference
-- **[Next.js](https://nextjs.org/)** - React framework for server-rendered applications (used for docs)
 - **[Turborepo](https://turbo.build/repo)** - High-performance build system for JavaScript and TypeScript monorepos
 - **[Nativewind](https://www.nativewind.dev/overview/)** - Styling system that allows for tailwind inline styles
 - **[React Native Reusables](https://rnr-docs.vercel.app/getting-started/introduction/)** - Premade customizable components that use Nativewind
