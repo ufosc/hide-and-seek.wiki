@@ -23,3 +23,7 @@ If you've run into a problem you believe others may run into, please include it 
 ### Unknown at rule @tailwind in global.css
 
 * Make sure you install the VSCode Tailwind CSS IntelliSense extension and at the bottom right, click the button that says `css` and change it to `tailwind css`
+
+### Network Request Failed
+
+This is likely due to your Supabase project being paused, go to your Supabase Dashboard to restore your project.
